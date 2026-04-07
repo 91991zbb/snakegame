@@ -1,0 +1,3 @@
+C:/Users/aaa76/Desktop/SnakeGame/build/CMakeFiles/SnakeGame.dir
+C:/Users/aaa76/Desktop/SnakeGame/build/CMakeFiles/edit_cache.dir
+C:/Users/aaa76/Desktop/SnakeGame/build/CMakeFiles/rebuild_cache.dir
